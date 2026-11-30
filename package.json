@@ -1,0 +1,15 @@
+{
+  "name": "iclippy-x",
+  "private": true,
+  "version": "1.0.0",
+  "description": "100% local cross-platform clipboard manager (macOS + Windows)",
+  "scripts": {
+    "tauri": "tauri",
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "test": "cargo test --manifest-path src-tauri/Cargo.toml"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2"
+  }
+}

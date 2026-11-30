@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Minimal permissions: events + the app's own commands. No fs, http or shell plugins.",
+  "windows": ["panel", "settings"],
+  "permissions": ["core:default"]
+}

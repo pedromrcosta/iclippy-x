@@ -1,0 +1,70 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "iClippy X",
+  "version": "1.0.0",
+  "identifier": "com.pedrocosta.iclippy.cross",
+  "build": {
+    "frontendDist": "../src"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "label": "panel",
+        "url": "index.html",
+        "title": "iClippy",
+        "width": 440,
+        "height": 480,
+        "resizable": false,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "skipTaskbar": true,
+        "visible": false,
+        "visibleOnAllWorkspaces": true,
+        "shadow": true
+      },
+      {
+        "label": "settings",
+        "url": "settings.html",
+        "title": "iClippy Settings",
+        "width": 480,
+        "height": 720,
+        "resizable": false,
+        "visible": false,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src ipc: http://ipc.localhost; object-src 'none'; base-uri 'none'; form-action 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "category": "Utility",
+    "shortDescription": "100% local clipboard history",
+    "copyright": "\u00a9 2026 Pedro Costa. 100% local \u2014 no network, no telemetry.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "11.0",
+      "signingIdentity": "-"
+    },
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "nsis": {
+        "installMode": "currentUser"
+      }
+    },
+    "publisher": "Pedro Costa",
+    "homepage": "https://github.com/pedromrcosta/iclippy-x",
+    "longDescription": "A 100% local clipboard history manager for macOS and Windows, inspired by Ditto. Text and images, searchable, global shortcut, portable mode. No network, no telemetry."
+  }
+}
