@@ -65,6 +65,7 @@
     },
     "publisher": "Pedro Costa",
     "homepage": "https://github.com/pedromrcosta/iclippy-x",
-    "longDescription": "A 100% local clipboard history manager for macOS and Windows, inspired by Ditto. Text and images, searchable, global shortcut, portable mode. No network, no telemetry."
+    "longDescription": "A 100% local clipboard history manager for macOS and Windows, inspired by Ditto. Text and images, searchable, global shortcut, portable mode. No network, no telemetry.",
+    "license": "MIT"
   }
 }

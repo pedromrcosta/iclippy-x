@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "100% local cross-platform clipboard manager (macOS + Windows)",
+  "license": "MIT",
   "scripts": {
     "tauri": "tauri",
     "dev": "tauri dev",

@@ -97,3 +97,7 @@ from the app you're pasting into. `mac_panel.rs` turns it into a non-activating 
 
 **Windows focus:** the foreground window is remembered when the panel opens and restored
 before `Ctrl+V` is sent with `SendInput`.
+
+## License
+
+[MIT](LICENSE) © 2026 Pedro Costa

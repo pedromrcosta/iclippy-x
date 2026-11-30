@@ -3,6 +3,7 @@ name = "iclippy-x"
 version = "1.0.0"
 description = "100% local cross-platform clipboard manager"
 authors = ["Pedro Costa"]
+license = "MIT"
 repository = "https://github.com/pedromrcosta/iclippy-x"
 edition = "2021"
 
